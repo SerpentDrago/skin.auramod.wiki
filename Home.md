@@ -1,6 +1,6 @@
-#Matrix Install Instructions
+# **Matrix** Install Instructions
 
-Please follow ALL instructions in order, You can complete all  instructions from inside kodi 
+Please follow **ALL** instructions **in order**, You can complete all  instructions from inside kodi 
 
  Before starting Make sure *Update Official add-ons from* is set to   **Any Repositories**. I'd also suggest setting *updates* to **Notify, but don't' install updates**. Allowing you to choose when to update
 ![image](https://user-images.githubusercontent.com/21133858/110848870-8ee72280-827c-11eb-87a6-0bf68538522c.png)
