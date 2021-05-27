@@ -15,3 +15,5 @@ Please follow **ALL** instructions **in order**, You can complete all  instructi
 6. Install  **colorbox Script** from *Auramod Repo AIO* by going *install from repository > Auramod Repo AIO > Program add-ons >* Wait for it to complete
 7. Install  **AuraMOD** from *Auramod Repo AIO* by going *install from repository > Auramod Repo AIO > Look and feel > Skin* Wait for it to complete , switching skins when prompted 
 8. Restart Kodi after going though AuraMod's first time Wizard 
+
+Proceed to the [Post Install Instructions](https://github.com/SerpentDrago/skin.auramod/wiki/Post-Install-Instructions) in the wiki. 
